@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelian FTR - FaturChain</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            font-family: Arial, sans-serif;
+            background: #080d19;
+            color: white;
+        }
+        .container {
+            max-width: 520px;
+            margin: 45px auto;
+            padding: 28px;
+            background: #111c30;
+            border: 1px solid #263b5c;
+            border-radius: 16px;
+        }
+        h1 { color: #49a8ff; }
+        p { color: #c3cee0; line-height: 1.6; }
+        input {
+            width: 100%;
+            padding: 14px;
+            margin: 12px 0;
+            border-radius: 8px;
+            border: 1px solid #49617f;
+            background: #080d19;
+            color: white;
+            font-size: 17px;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            border: 0;
+            border-radius: 8px;
+            background: #287ed1;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #080d19;
+            border-radius: 8px;
+            color: #49a8ff;
+        }
+        .notice {
+            margin-top: 20px;
+            padding: 14px;
+            border: 1px solid #a87527;
+            border-radius: 8px;
+            color: #ffc66d;
+            font-size: 13px;
+        }
+        a { color: #49a8ff; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>FaturCoin (FTR)</h1>
+        <p>Halaman informasi rencana pembelian FaturCoin di ekosistem FaturChain.</p>
+
+        <h2>Rp200 / FTR</h2>
+        <p>Harga rencana, bukan harga pasar atau penawaran aktif.</p>
+
+        <label for="amount">Nominal simulasi (Rupiah)</label>
+        <input id="amount" type="number" min="1"
+               placeholder="Contoh: 100000">
+
+        <button onclick="calculate()">Hitung estimasi FTR</button>
+
+        <div class="result" id="result">
+            Hasil simulasi akan muncul di sini.
+        </div>
+
+        <div class="notice">
+            PENJUALAN BELUM AKTIF.
+            Halaman ini belum menerima pembayaran, pesanan,
+            atau mengirim token. Jangan transfer uang ke pihak mana pun
+            atas nama pembelian FTR.
+        </div>
+
+        <p><a href="../index.html">Kembali ke halaman utama</a></p>
+    </main>
+
+    <script>
+        function calculate() {
+            const amount = Number(document.getElementById("amount").value);
+            const result = document.getElementById("result");
+
+            if (!Number.isFinite(amount) || amount <= 0) {
+                result.textContent = "Masukkan nominal yang valid.";
+                return;
+            }
+
+            const ftr = amount / 200;
+
+            result.textContent =
+                "Estimasi simulasi: " +
+                ftr.toLocaleString("id-ID") + " FTR";
+        }
+    </script>
+</body>
+</html>

@@ -1,70 +1,89 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FaturChain - Blockchain Network</title>
+<title>Beli FaturCoin (FTR) | FaturChain</title>
 <link rel="stylesheet" href="css/style.css">
+<style>
+.hero{background:linear-gradient(135deg,#101d3a,#1765a5);color:white;text-align:center;padding:55px 20px;border-radius:18px;margin:20px auto;max-width:950px}
+.hero h1{font-size:38px}
+.price{font-size:32px;font-weight:bold;margin:20px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.actions a{padding:14px 25px;border-radius:9px;text-decoration:none;font-weight:bold}
+.buy{background:#35c58a;color:#062b1c}
+.sell{background:white;color:#123b68}
+.notice{background:#fff4dc;color:#654300;padding:16px;margin:20px auto;max-width:900px;border-radius:10px}
+.info{padding:20px;margin:20px auto;max-width:900px;background:white;border:1px solid #ddd;border-radius:12px}
+</style>
 </head>
 <body>
 <header>
-    <h2>FaturChain</h2>
-    <nav>
-        <a href="#tentang">Tentang</a>
-        <a href="#tokenomics">Tokenomics</a>
-        <a href="#jaringan">Jaringan</a>
-    </nav>
+<h2>FaturChain</h2>
+<nav>
+<a href="#tentang">Tentang</a>
+<a href="#tokenomics">Tokenomics</a>
+<a href="#jaringan">Jaringan</a>
+</nav>
 </header>
 
 <main>
 <section class="hero">
-    <p class="tag">EVM COMPATIBLE BLOCKCHAIN</p>
-    <h1>Membangun Ekosistem Digital Bersama FaturChain</h1>
-    <p>FaturChain adalah proyek blockchain berbasis QBFT dengan native coin FaturCoin (FTR).</p>
-    <span class="status">JARINGAN BELUM DILUNCURKAN</span>
-</section>
-<a href="pages/pembelian.html" style="display:inline-block;margin:22px 8px 0;padding:12px 20px;background:#287ed1;color:#fff;text-decoration:none;border-radius:8px;font-weight:bold;">Informasi Pembelian FTR</a>
-<section id="tentang">
-    <h2>Tentang FaturChain</h2>
-    <p>FaturChain dirancang sebagai jaringan blockchain kompatibel EVM dengan Chain ID 7777.</p>
-</section>
-
-<section id="tokenomics">
-    <h2>Tokenomics FTR</h2>
-    <h3>100.000.000 FTR</h3>
-    <p>Total suplai maksimum yang direncanakan.</p>
-    <ul>
-        <li>Owner: 55%</li>
-        <li>Sale: 5%</li>
-        <li>Validator Reserve: 20%</li>
-        <li>Ecosystem Reserve: 20%</li>
-    </ul>
-    <p>Harga rencana penjualan: Rp200/FTR. Penjualan belum aktif.</p>
+<p>FATURCHAIN DIGITAL ASSET</p>
+<h1>FaturCoin (FTR)</h1>
+<p>Koin digital dalam ekosistem FaturChain.</p>
+<div class="price">Rp200 / FTR</div>
+<p>Harga rencana, bukan harga pasar aktif.</p>
+<div class="actions">
+<a class="buy" href="pages/pembelian.html">BELI FTR</a>
+<a class="sell" href="pages/pembelian.html">JUAL FTR</a>
+</div>
+<h3>STATUS TRANSAKSI: BELUM AKTIF</h3>
 </section>
 
+<div class="notice">
+<strong>Perhatian:</strong> FTR belum diterbitkan pada jaringan aktif. Pembelian dan penjualan sungguhan belum tersedia. Jangan mengirim uang atau aset kripto.
+</div>
 
-<section id="beli">
-    <h2>Kalkulator FaturCoin (FTR)</h2>
-    <p>Harga rencana: Rp200 per FTR</p>
-    <p>Masukkan nominal rupiah:</p>
-    <input id="idrAmount" type="number" min="1" placeholder="Contoh: 100000">
-    <button onclick="calculateFTR()">Hitung FTR</button>
-    <h3 id="ftrResult">Penjualan belum aktif</h3>
-    <p>Simulasi perhitungan saja. Belum menerima pembayaran atau pesanan.</p>
+<section class="info" id="tentang">
+<h2>Tentang FaturChain</h2>
+<p>FaturChain dirancang sebagai jaringan blockchain kompatibel EVM dengan Chain ID 7777 dan konsensus QBFT.</p>
 </section>
 
-<section id="jaringan">
-    <h2>Status Jaringan</h2>
-    <p>Chain ID: 7777</p>
-    <p>Konsensus: QBFT</p>
-    <p>Target validator: 4</p>
-    <p>Status: Dalam tahap pengembangan.</p>
+<section class="info" id="tokenomics">
+<h2>Tokenomics FTR</h2>
+<h3>100.000.000 FTR</h3>
+<ul>
+<li>Owner: 55%</li>
+<li>Sale: 5%</li>
+<li>Validator Reserve: 20%</li>
+<li>Ecosystem Reserve: 20%</li>
+</ul>
+<p>Harga rencana: Rp200/FTR.</p>
+</section>
+
+<section class="info">
+<h2>Kalkulator FaturCoin</h2>
+<p>Masukkan nominal rupiah:</p>
+<input id="idrAmount" type="number" min="1" placeholder="Contoh: 100000">
+<button onclick="calculateFTR()">Hitung FTR</button>
+<h3 id="ftrResult">Masukkan nominal.</h3>
+<p>Simulasi perhitungan saja.</p>
+</section>
+
+<section class="info" id="jaringan">
+<h2>Status Jaringan</h2>
+<p>Chain ID: 7777</p>
+<p>Konsensus: QBFT</p>
+<p>Target validator: 4</p>
+<p>Status: Dalam pengembangan.</p>
 </section>
 </main>
 
-<footer>
-    <p>FaturChain © 2026 - Informasi Proyek</p>
-    <p>FTR belum diterbitkan pada jaringan aktif dan belum tersedia untuk diperjualbelikan.</p>
+<footer style="text-align:center;padding:25px">
+<p>FaturChain © 2027</p>
+<p>FTR belum tersedia untuk diperjualbelikan.</p>
 </footer>
 <script src="js/sale.js"></script>
 </body>
